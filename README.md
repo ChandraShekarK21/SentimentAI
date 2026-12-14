@@ -317,7 +317,7 @@ The local Python environment also passed dependency consistency checks.
 
 Streamlit Community Cloud deployment is planned.
 
-The live application URL will be added after successful deployment.
+[Launch SentimentAI](https://sentimentai-csk.streamlit.app/)
 
 ## ⚠️ Limitations
 
