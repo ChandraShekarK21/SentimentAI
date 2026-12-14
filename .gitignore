@@ -1,0 +1,43 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Local database
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+
+# Temporary test files
+test_bulk.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Training dataset
+train.txt
+test.txt
+val.txt
+
+# Initial experimental notebook
+ML_NLP.ipynb
